@@ -1,22 +1,14 @@
 <!doctype html>
 <html lang="th">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rune Egg - ทดสอบ</title>
-<style>body{font:18px/1.6 system-ui,sans-serif;background:#fff3d4;color:#221c35;margin:0;padding:24px}b{font-size:44px;display:block}code{word-break:break-all}</style>
-<h1>ทดสอบรับข้อมูล</h1>
-<p>นาทีออกกำลังกาย <b id="min">-</b></p>
-<p>ก้าว <b id="steps">-</b></p>
-<p>ลิงก์ที่ได้รับ: <code id="raw"></code></p>
-<script>
-function show() {
-  const p = new URLSearchParams(location.hash.slice(1));
-  for (const k of ['min', 'steps']) {
-    const n = parseFloat((p.get(k) ?? '').replaceAll(',', ''));
-    document.getElementById(k).textContent = Number.isFinite(n) ? Math.floor(n) : 'ไม่ได้รับ';
-  }
-  document.getElementById('raw').textContent = location.hash || '(ไม่มี)';
-}
-addEventListener('hashchange', show);
-show();
-</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Rune Egg</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Jersey+15&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app"><noscript>ต้องเปิด JavaScript</noscript></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
