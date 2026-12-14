@@ -5,6 +5,7 @@ import {parse, apply, fresh, restore, xp, level, need, form} from './rules.js';
 test('reads numbers from the link', () => {
   assert.deepEqual(parse('#min=12.0&steps=2,550'), {min: 12, steps: 2550});
   for (const bad of ['', '#min=8', '#min=abc&steps=5', '#min=-1&steps=5']) assert.equal(parse(bad), null, bad);
+  assert.deepEqual(parse('#min=&steps=2550'), {min: 0, steps: 2550});
 });
 test('totals become XP without double counting', () => {
   const s = apply(fresh(), {min: 12, steps: 2550});

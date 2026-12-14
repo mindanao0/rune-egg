@@ -77,7 +77,7 @@ app.addEventListener('click', e => {
   if (act === 'path') save.path = b.dataset.path;
   else if (act === 'seen') save.seen = form(level(xp(save)), save.path);
   else if (act === 'reset') {
-    if (!confirm('ลบน้องตัวนี้แล้วเริ่มจากไข่ใหม่?')) return;
+    if (!confirm('ลบน้องตัวนี้แล้วเริ่มจากไข่ใหม่? ต้องเปลี่ยนวันเริ่มใน Shortcut เป็นวันนี้ด้วย')) return;
     save = fresh(); gained = 0; view = 'home';
   } else view = act;
   store(); render(); scrollTo(0, 0);
